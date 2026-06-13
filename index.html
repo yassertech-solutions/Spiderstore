@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPIDERVAMPIRE BM X STORE</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+/* WELCOME PAGE */
+
+#welcome{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100vh;
+background:
+linear-gradient(135deg,#000,#111,#220000);
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:9999;
+text-align:center;
+}
+
+#welcome img{
+width:150px;
+height:150px;
+border-radius:50%;
+border:4px solid red;
+box-shadow:0 0 30px red;
+}
+
+#welcome h1{
+margin-top:20px;
+font-size:35px;
+color:red;
+text-shadow:0 0 20px red;
+}
+
+.enter-btn{
+margin-top:25px;
+padding:15px 40px;
+background:red;
+border:none;
+color:white;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+box-shadow:0 0 20px red;
+}
+
+.enter-btn:hover{
+transform:scale(1.1);
+}
+
+#main{
+display:none;
+padding:20px;
+}
+
+/* PROFILE */
+
+.profile{
+text-align:center;
+margin-bottom:30px;
+}
+
+.profile img{
+width:120px;
+height:120px;
+border-radius:50%;
+border:3px solid cyan;
+}
+
+.profile h2{
+margin-top:10px;
+color:cyan;
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border-radius:20px;
+padding:20px;
+box-shadow:0 0 15px rgba(255,0,0,.5);
+}
+
+.card h3{
+color:red;
+margin-bottom:10px;
+}
+
+.btn{
+display:inline-block;
+margin-top:10px;
+padding:10px 20px;
+background:red;
+border-radius:20px;
+text-decoration:none;
+color:white;
+}
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME PAGE -->
+
+<div id="welcome">
+
+<img src="https://files.catbox.moe/k6wqpo.jpeg">
+
+<h1>SPIDERVAMPIRE BM X STORE</h1>
+
+<button class="enter-btn" onclick="enterSite()">
+ENTER STORE
+</button>
+
+</div>
+
+<!-- MAIN WEBSITE -->
+
+<div id="main">
+
+<div class="profile">
+<img src="https://files.catbox.moe/k6wqpo.jpeg">
+<h2>SPIDER VAMPIRE</h2>
+<p>Premium Apps • Bots • Panels • Games</p>
+</div>
+
+<!-- HAPA NDIPO UTAONGEZA CARDS ZOTE -->
+
+</div>
+
+<script>
+
+function enterSite(){
+document.getElementById("welcome").style.display="none";
+document.getElementById("main").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
